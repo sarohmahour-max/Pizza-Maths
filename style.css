@@ -1,0 +1,21 @@
+body {
+    background-image:
+    linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url(https://png.pngtree.com/thumb_back/fw800/background/20240102/pngtree-italian-pizza-doodle-pattern-a-seamless-print-of-national-culinary-delight-image_13911202.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header {
+    text-align: center;
+    font-size: large;
+    color: rgb(3, 3, 3);
+    font-size: 35px;
+
+}
+header p{
+    color: #e6860a;
+    margin-top:-40px;
+}
