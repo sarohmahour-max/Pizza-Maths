@@ -19,3 +19,17 @@ header p{
     color: #e6860a;
     margin-top:-40px;
 }
+.pizza {
+    display: inline-block;
+    width:100px;
+    background:#e6860a;
+    height :100px;
+    border:8px solid #f6c945;
+    border-radius: 49%;
+
+}
+.bar {
+  height: 30px;
+  background: #c8742c;
+  border-radius: 15px;
+}
