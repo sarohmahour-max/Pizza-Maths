@@ -1,3 +1,5 @@
+
+/*background of website*/
 body {
     background-image:
     linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
@@ -7,7 +9,9 @@ body {
     min-height: 100vh;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    text-align: center;
 }
+/*styling of h1 headind*/
 header {
     text-align: center;
     font-size: large;
@@ -15,10 +19,12 @@ header {
     font-size: 35px;
 
 }
+/*styling of p tag in header*/
 header p{
     color: #e6860a;
     margin-top:-40px;
 }
+/*styles the circular pizza shape*/
 .pizza {
     display: inline-block;
     width:100px;
@@ -26,10 +32,15 @@ header p{
     height :100px;
     border:8px solid #f6c945;
     border-radius: 49%;
+    
 
 }
+/*styles the horizontal comparision bars*/
 .bar {
   height: 30px;
-  background: #c8742c;
-  border-radius: 15px;
+  background: #110257;
+  border-radius: 5px;
+  margin:10px auto;
+  text-align: left;
+
 }

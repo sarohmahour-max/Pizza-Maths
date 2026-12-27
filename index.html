@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--sets the title -->
     <title>Pizza maths</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -11,18 +12,23 @@
     <header>
     <h1>I love pizza! </h1>
     <p> You love pizza too !</p></header>
-    <!--slider-->
-    <input type="range" id="size" min ="6" max="20" value="10" >
+    <!--slider to change pizza's size-->
+    <input type="range" id="size" min ="6" max="20"  step="0.1" value="10" >
+    <!--current diameter and  area-->
     <p>Diameter: 
         <span id="sizeLabel">10</span> inches</p>
          <p>Area:
          <span id="area">79</span> square inches</p>
+         <!--visual representation of the adjustable single pizza-->
          <p>One pizza:</p>
          <div class="pizza" id="bigPizza"></div>
+         <!--visual representation of 2 fixed pizza-->
          <p>Two 10-inch pizzas (157 square inches):</p>
         <div class="pizza"></div>
         <div class="pizza"></div>
+        <!--Bar chart comparing the area of one pizza vs two 10-inch-->
         <p>Area of one pizza:</p>
+
         <div class="bar" id="oneBar" style="width: 79px"></div>
         <p>Area of two 10-inch pizzas:</p>
         <div class="bar" style="width: 157px"></div>
